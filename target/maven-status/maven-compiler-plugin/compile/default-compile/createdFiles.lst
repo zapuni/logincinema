@@ -1,0 +1,6 @@
+com\mycompany\login\DAO\CustomerDAO.class
+com\mycompany\login\Model\Customer.class
+com\mycompany\login\Controller\CustomerCtl.class
+com\mycompany\login\Model\Member.class
+com\mycompany\login\DAO\DAO.class
+com\mycompany\login\Model\LoyaltyCard.class
